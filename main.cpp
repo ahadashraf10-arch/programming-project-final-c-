@@ -1,6 +1,6 @@
 /**
  * ============================================================
- *  Movie Manager — Combined Demo (OnlineGDB version)
+ *  Movie Manager — Combined 
  *  Student 1: Mahimul Islam Shimul  (App 1)
  *  Student 2: Ahad Ibna Ashraf      (App 2)
  * ============================================================   
